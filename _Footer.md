@@ -1,3 +1,12 @@
+# Need statement:
+Automatic Nuts and Bolts Dispensing Machine.
+
+
+
+
+## Questions and Answers:
+
+
 |SL.NO|        QUESTION     |        ANSWER       |OBJECTIVE/FUNCTION/CONSTRAINT|
 |-----|----------------------|---------------------|-----------------------------|
 |1.|How much will the machine cost?|Around Rs 4000|Constraint|
