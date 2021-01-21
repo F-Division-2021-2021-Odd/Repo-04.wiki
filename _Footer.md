@@ -37,4 +37,4 @@ Automatic Nuts and Bolts Dispensing Machine.
 _Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
 
 ## version 1.2
-_Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. the machine should be within 2 kg of weight. Should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
+_Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
