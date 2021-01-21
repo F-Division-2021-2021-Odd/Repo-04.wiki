@@ -25,7 +25,7 @@ Automatic Nuts and Bolts Dispensing Machine.
 |14.|What should be the size of the nut and bolts?| Minimum 7 mm , maximum 15 mm|Objective|
 |15.|How should the machine be operated?| It should be operated manually|Objective|
 
-## 1.2 Requirement Review
+## 1.2 Basic survey Requirement 
 |SL.NO|  OBSERVATIONS  |  REQUIREMENTS  |
 |-----|----------------|----------------|
 |1.| Weight of machine| it should be easy to be portable |
@@ -40,26 +40,38 @@ _Design an automated nuts and bolts dispenser. The increasing demands in the fie
 _Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
 
 
-## version 1.3
-|sl no.|components| 
+## 1.3 Identifying clients Requirtment
+step 1:prepare list of the objectives
+|sl no.|objectives|
 |------|----------|
-|1|DC-DC LM2596 Buck Converter|
-|2|16×2 LCD|
-|3|360 Degree Continuous Rotation Servo Motor|
-|4|Stepper Motor NEMA 17|
-|5|A4988 Stepper Motor Driver|
-|6|IR Proximity Sensor|
-|7|Buttons|
-|8|Micro Limit Switch|
-|9|Arduino Board|
+|1|Machine should be Semi-automatic|
+|2|Machine should be portable.
+|3|Machine should be hygienic.
+|4|Machine should be User-friendly.
 
-## version 1.4
-# circuit diagram
-![](https://howtomechatronics.com/wp-content/uploads/2017/11/DIY-Vending-Machine-Arduino-based-Mechatronics-Project-Cirucit-Schematic.png)
+## 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
 
+      Table 4: Identified Constraints
+|Sl.No|Constraints|
+|-----|-----------|
+|1|Machine should be less weighted
+|2|Dimensions 8 cubic ft
+|3|Machine should dispense atleast 5 nuts for a min
+|4|Machine should dispense atleast 5 types of nuts
+|5|Machine should dispense a nut at a time
+|6|The machine should work for 3 HRS continuously.
+|7|Machine should be durable for 8 to 10 uses.
+|8|It must be made up of non-toxic material.
+|9|Cost of the machine should be within Rs-4000
 
-### version 1.5
-# Refernces
-1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
-2. https://youtu.be/BHQBsswUeT0
-3.
+## 1.5 Establish Functions
+Step 1: Prepare a list of design functions
+
+          Table 5: Identified Functions
+|Sl.No|Functions|
+|-----|---------|
+|1|It should dispense nuts
+|2|It should have power backup
+|3|indicate that process has been completed to the user
+|4|Detect the exact types of nuts
