@@ -33,14 +33,14 @@ Automatic Nuts and Bolts Dispensing Machine.
 |3.|No. of nuts and bolts to be dispensed| 5 nuts and bolts per minute|
 |4.| materials used | must be non toxic and light weight|
 
-## version 1.1
+### Version1.1
 _Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
 
-## version 1.2
+### Version 1.2
 _Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
 
 
-## 1.3 Identifying clients Requirtment
+### Version 1.3 Identifying clients Requirtment
 step 1:prepare list of the objectives
 |sl no.|objectives|
 |------|----------|
@@ -49,7 +49,7 @@ step 1:prepare list of the objectives
 |3|Machine should be hygienic.
 |4|Machine should be User-friendly.
 
-## 1.4 Identify constraints
+### Version 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
 
       Table 4: Identified Constraints
@@ -65,7 +65,7 @@ Step 1: Prepare a list of design constraints
 |8|It must be made up of non-toxic material.
 |9|Cost of the machine should be within Rs-4000
 
-## 1.5 Establish Functions
+## Version 1.5 Establish Functions
 Step 1: Prepare a list of design functions
 
           Table 5: Identified Functions
@@ -75,3 +75,25 @@ Step 1: Prepare a list of design functions
 |2|It should have power backup
 |3|indicate that process has been completed to the user
 |4|Detect the exact types of nuts
+
+
+### Version 1.6
+|sl no.|components| 
+|------|----------|
+|1|DC-DC LM2596 Buck Converter|
+|2|16×2 LCD|
+|3|360 Degree Continuous Rotation Servo Motor|
+|4|Stepper Motor NEMA 17|
+|5|A4988 Stepper Motor Driver|
+|6|IR Proximity Sensor|
+|7|Buttons|
+|8|Micro Limit Switch|
+|9|Arduino Board|
+
+
+
+### Version 1.7
+# Refernces
+1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
+2. https://youtu.be/BHQBsswUeT0
+3.
