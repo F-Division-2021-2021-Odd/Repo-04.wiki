@@ -38,3 +38,28 @@ _Design an automated nuts and bolts dispenser. The increasing demands in the fie
 
 ## version 1.2
 _Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
+
+
+## version 1.3
+|sl no.|components| 
+|------|----------|
+|1|DC-DC LM2596 Buck Converter|
+|2|16×2 LCD|
+|3|360 Degree Continuous Rotation Servo Motor|
+|4|Stepper Motor NEMA 17|
+|5|A4988 Stepper Motor Driver|
+|6|IR Proximity Sensor|
+|7|Buttons|
+|8|Micro Limit Switch|
+|9|Arduino Board|
+
+## version 1.4
+# circuit diagram
+![](https://howtomechatronics.com/wp-content/uploads/2017/11/DIY-Vending-Machine-Arduino-based-Mechatronics-Project-Cirucit-Schematic.png)
+
+
+### version 1.5
+# Refernces
+1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
+2. https://youtu.be/BHQBsswUeT0
+3.
