@@ -14,9 +14,9 @@
 |3.|What should be the dimension of the Machine?|Dimension: 1.5 ft. x  1.5 ft. x 1.5 ft.  |Constraint|
 |4.|What should the Machine Dispense?| Bolts and nuts|Objective|
 |5.|Machine should be fixed or portable?| It should be portable|Objective|
-|6.|What should be the weight range of the machine| 2 kg|Constraint|
+|6.|What should be the weight range of the machine?| 2 kg|Constraint|
 |7.|Should the the machine have a power backup?| Yes , it should|Function|
-|8.|How many nuts and bolts should the machine dispense per minute| 5 Nuts and bolts|COnstraint|
+|8.|How many nuts and bolts should the machine dispense per minute?| 5 Nuts and bolts|COnstraint|
 |9.|Should the machine alert the user after dispensing is complete?| Yes, it should|Function|
 |10.|When should the machine be completed?| Around 3 months|Constraint|
 |11.|Should the machine have a security system?| Yes , the machine should have a lock|Function|
