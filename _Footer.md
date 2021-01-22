@@ -74,10 +74,13 @@ Step 1: Prepare a list of design functions
 |1|It should dispense nuts
 |2|It should have power backup
 |3|Indicate that process has been completed to the user
-|4|Detect the exact types of nuts
+|4|Detect the exact types of nuts and bolts required
 |5|Hold the nuts and bolts
 |6|It should have a security system
 |7|It should have a refill system
+|8|It should have a power system
+|9|Hold the dispensed nuts and bolts
+ 
 
 ## 1.6 Basic components
 |SL NO.|COMPONENTS| 
