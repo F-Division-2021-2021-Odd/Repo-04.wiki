@@ -39,7 +39,7 @@ _Design an automated nuts and bolts dispenser. The increasing demands in the fie
 
 ## 1.3 Identifying clients Requirtment
 step 1:prepare list of the objectives
-|sl no.|objectives|
+|SL NO.| OBSERVATION |
 |------|----------|
 |1|Machine should be Semi-automatic|
 |2|Machine should be portable.
@@ -53,7 +53,7 @@ _Design a automated nuts and bolts dispenser which is user friendly and portable
 Step 1: Prepare a list of design constraints
 
       Table 4: Identified Constraints
-|Sl.No|Constraints|
+|SL NO.| CONSTRAINTS |
 |-----|-----------|
 |1|The range of the machine should be under 2kg
 |2|Dimensions 8 cubic ft
@@ -69,8 +69,8 @@ Step 1: Prepare a list of design constraints
 Step 1: Prepare a list of design functions
 
           Table 5: Identified Functions
-|Sl.No|Functions|
-|-----|---------|
+|SL NO.| FUNCTIONS |
+|------|-----------|
 |1|It should dispense nuts
 |2|It should have power backup
 |3|Indicate that process has been completed to the user
@@ -80,7 +80,7 @@ Step 1: Prepare a list of design functions
 |7|It should have a refill system
 
 ## 1.6 Basic components
-|Sl no.|components| 
+|SL NO.|COMPONENTS| 
 |------|----------|
 |1|DC-DC LM2596 Buck Converter|
 |2|16×2 LCD|
