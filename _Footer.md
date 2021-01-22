@@ -1,5 +1,5 @@
 # Need Statement:
-Automatic Nuts and Bolts Dispensing Machine.
+# Automatic Nuts and Bolts Dispensing Machine.
 
 
 
@@ -63,7 +63,7 @@ Step 1: Prepare a list of design constraints
 |6|The machine should work for 3 HRS continuously.
 |7|Machine should be durable for 8 to 10 uses.
 |8|It must be made up of non-toxic material.
-|9|Cost of the machine should be within Rs-4000
+|9|Cost of the machine should be within Rs=4000
 
 ## 1.5 Establish Functions
 Step 1: Prepare a list of design functions
