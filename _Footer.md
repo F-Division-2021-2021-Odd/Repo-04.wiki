@@ -32,7 +32,7 @@ Automatic Nuts and Bolts Dispensing Machine.
 |1.| Weight of machine| It should be easy to be portable |
 |2.|Cost of the machine| Should be built with minimum budget|
 |3.|No. of nuts and bolts to be dispensed| 5 nuts and bolts per minute|
-|4.| materials used | Must be non toxic and light weight|
+|4.| Materials used | Must be non toxic and light weight|
 
 ### Version1.1
 _Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
