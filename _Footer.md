@@ -25,6 +25,7 @@ Automatic Nuts and Bolts Dispensing Machine.
 |14.|What should be the size of the nut and bolts?| Minimum 7 mm , maximum 15 mm|Constraint|
 |15.|How should the machine be operated?| It should be operated manually|Objective|
 
+
 ## 1.2 Basic survey Requirement 
 |SL.NO|  OBSERVATIONS  |  REQUIREMENTS  |
 |-----|----------------|----------------|
@@ -54,7 +55,7 @@ Step 1: Prepare a list of design constraints
       Table 4: Identified Constraints
 |Sl.No|Constraints|
 |-----|-----------|
-|1|Machine should be less weighted
+|1|The range of the machine should be under 2kg
 |2|Dimensions 8 cubic ft
 |3|Machine should dispense atleast 5 nuts for a min
 |4|Machine should dispense atleast 5 types of nuts
@@ -72,12 +73,14 @@ Step 1: Prepare a list of design functions
 |-----|---------|
 |1|It should dispense nuts
 |2|It should have power backup
-|3|indicate that process has been completed to the user
+|3|Indicate that process has been completed to the user
 |4|Detect the exact types of nuts
-
+|5|Hold the nuts and bolts
+|6|It should have a security system
+|7|It should have a refill system
 
 ## 1.6 Basic components
-|sl no.|components| 
+|Sl no.|components| 
 |------|----------|
 |1|DC-DC LM2596 Buck Converter|
 |2|16×2 LCD|
