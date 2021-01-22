@@ -26,6 +26,10 @@
 |15.|How should the machine be operated?| It should be operated manually|Objective|
 
 
+### Version1.1
+_Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
+
+
 ## 1.2 Basic survey Requirement 
 |SL.NO|  OBSERVATIONS  |  REQUIREMENTS  |
 |-----|----------------|----------------|
@@ -34,8 +38,8 @@
 |3.|No. of nuts and bolts to be dispensed| 5 nuts and bolts per minute|
 |4.| Materials used | Must be non toxic and light weight|
 
-### Version1.1
-_Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
+### Version 1.2
+_Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  1.5 ft. x  1.5 ft. x 1.5 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
 
 ## 1.3 Identifying clients Requirtment
 Step 1:Prepare list of the objectives
@@ -46,8 +50,6 @@ Step 1:Prepare list of the objectives
 |3|Machine should be hygienic.
 |4|Machine should be User-friendly.
 
-### Version 1.2
-_Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  2 ft. x  2 ft. x 2 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
 
 ## 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
