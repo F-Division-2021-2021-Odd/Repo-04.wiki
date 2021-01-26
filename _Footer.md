@@ -93,7 +93,7 @@ Step 1: Prepare a list of design functions
 |SL NO.|COMPONENTS| Image|
 |------|----------|------|
 |1|DC-DC LM2596 Buck Converter|<img src="https://5.imimg.com/data5/NU/WM/MY-2/lm2596-dc-dc-buck-converter-step-down-power-module-500x500.jpg" width="100">|
-|2|16×2 LCD|
+|2|16×2 LCD|<img src="https://www.elementzonline.com/image/cache/catalog/data/products/DISPLAY/LCD%20display/16x2%20LCD%20DISPLAY%20BLUE-500x500.jpeg" width="100">|
 |3|360 Degree Continuous Rotation Servo Motor|
 |4|Stepper Motor NEMA 17|
 |5|A4988 Stepper Motor Driver|
