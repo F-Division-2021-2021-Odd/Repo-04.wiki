@@ -108,6 +108,11 @@ Step 1: Prepare a list of design functions
 
 <![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart.png) 
 
+## 1.8 SUB SYSTEM IDENTIFIED
+
+   1. Dispensing Unit
+   2. Storage Unit
+   3. Indicator
 
 
 
