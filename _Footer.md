@@ -51,9 +51,9 @@ Step 1:Prepare list of the objectives
 |4|Machine should be User-friendly.
 
 ### Version 1.3
- _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should be   
- under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should also be noted that the machine should be Semi-automatic,portable,hygenic,user 
- friendly,work for atleast 3 hours a day and should not cost more than Rs 4000_    
+ _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should 
+  be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should also be noted that the machine should be Semi-automatic,portable,hygenic,user 
+  friendly,work for atleast 3 hours a day and should not cost more than Rs 4000_    
 
 
 ## 1.4 Identify constraints
