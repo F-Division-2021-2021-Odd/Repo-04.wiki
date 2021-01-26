@@ -96,7 +96,7 @@ Step 1: Prepare a list of design functions
 |2|16×2 LCD|<img src="https://www.elementzonline.com/image/cache/catalog/data/products/DISPLAY/LCD%20display/16x2%20LCD%20DISPLAY%20BLUE-500x500.jpeg" width="100">|
 |3|360 Degree Continuous Rotation Servo Motor|<img src="https://images-na.ssl-images-amazon.com/images/I/519vOLnRQhL._SL1001_.jpg" width="100">
 |4|Stepper Motor NEMA 17|<img src="https://www.diyelectronics.co.za/store/60/nema-17-stepper-motor-168a-42-kg-cm.jpg" width="100">
-|5|A4988 Stepper Motor Driver|
+|5|A4988 Stepper Motor Driver|<img src="https://www.openimpulse.com/blog/wp-content/uploads/2017/01/Green-A4988-Stepper-Motor-Driver-1.jpg" width="100">
 |6|IR Proximity Sensor|
 |7|Buttons|
 |8|Micro Limit Switch|
