@@ -104,7 +104,17 @@ Step 1: Prepare a list of design functions
 
 
 
-### Version 1.7
+## 1.7 FUNCTION TREE
+
+<img src="
+
+
+
+
+
+
+
+
 # Refernces
 1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
 2. https://youtu.be/BHQBsswUeT0
