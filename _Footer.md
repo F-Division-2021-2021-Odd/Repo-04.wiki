@@ -97,7 +97,7 @@ Step 1: Prepare a list of design functions
 |3|360 Degree Continuous Rotation Servo Motor|<img src="https://images-na.ssl-images-amazon.com/images/I/519vOLnRQhL._SL1001_.jpg" width="100">
 |4|Stepper Motor NEMA 17|<img src="https://www.diyelectronics.co.za/store/60/nema-17-stepper-motor-168a-42-kg-cm.jpg" width="100">
 |5|A4988 Stepper Motor Driver|<img src="https://www.openimpulse.com/blog/wp-content/uploads/2017/01/Green-A4988-Stepper-Motor-Driver-1.jpg" width="100">
-|6|IR Proximity Sensor|
+|6|IR Proximity Sensor|<img src="https://5.imimg.com/data5/JI/GC/LW/SELLER-5648863/ir-proximity-sensor-500x500.jpg" width="100">
 |7|Buttons|
 |8|Micro Limit Switch|
 |9|Arduino Board|
