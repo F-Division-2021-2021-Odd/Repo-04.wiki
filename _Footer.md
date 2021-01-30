@@ -105,17 +105,17 @@ Step 1: Prepare a list of design functions
 
 ## 1.7 FUNCTION TREE
 
-<![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart.png) 
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart.png) 
 
 ## 1.8 FUNCTIONAL CLUSTERING
-
+![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart2.png)
 
 
 ## 1.9 SUB SYSTEM IDENTIFIED
 
    1. Dispensing Unit
    2. Storage Unit
-   3. Indicator
+   3. Indicating Unit
 
 
 
