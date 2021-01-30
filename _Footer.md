@@ -26,7 +26,7 @@
 |15.|How should the machine be operated?| It should be operated manually|Objective|
 
 
-### Version1.1
+### Problem Defination Version1.1
 _Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose.  _
 
 
@@ -38,7 +38,7 @@ _Design an automated nuts and bolts dispenser. The increasing demands in the fie
 |3.|No. of nuts and bolts to be dispensed| 5 nuts and bolts per minute|
 |4.| Materials used | Must be non toxic and light weight|
 
-### Version 1.2
+### Problem Defination Version 1.2
 _Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed  1.5 ft. x  1.5 ft. x 1.5 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day_
 
 ## 1.3 Identifying clients Requirtment
@@ -50,7 +50,7 @@ Step 1:Prepare list of the objectives
 |3|Machine should be hygienic.
 |4|Machine should be User-friendly.
 
-### Version 1.3
+### Problem Defination Version 1.3
  _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should 
   be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should also be noted that the machine should be Semi-automatic,portable,hygenic,user 
   friendly,work for atleast 3 hours a day and should not cost more than Rs 4000_    
@@ -86,7 +86,14 @@ Step 1: Prepare a list of design functions
 |6|It should have a refill system
 |7|It should have an on/off indicator
 |8|Hold the dispensed nuts and bolts
- 
+
+### Problem Defination Version 1.4
+
+  _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should 
+  be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should be noted that the machine should be Semi-automatic,portable,hygenic,user 
+  friendly,work for atleast 3 hours a day and should not cost more than Rs 4000.The machine should also come with security and a refill system. It should
+  indicate if the it is switched on or off and hold the dispensed nuts and bolts_   
+
 
 ## 1.6 Basic components
 |SL NO.|COMPONENTS| Image|
