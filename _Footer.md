@@ -131,7 +131,7 @@ Step 1: Prepare a list of design functions
 |BASE|<img src="https://4.imimg.com/data4/CV/AB/MY-24740248/fiber-wheel-500x500.jpg" width="100">  Wheels|
 |PASSAGE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.19.20%20AM.jpeg" width="200">
 |GATE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.26.33%20AM.jpeg" width="200">|
-|INDICATOR|<img src="https://5.imimg.com/data5/JI/GC/LW/SELLER-5648863/ir-proximity-sensor-500x500.jpg" width="200">
+|INDICATOR|<img src="https://www.elementzonline.com/image/cache/catalog/data/products/DISPLAY/LCD%20display/16x2%20LCD%20DISPLAY%20BLUE-500x500.jpeg" width="200">
 
 
 
