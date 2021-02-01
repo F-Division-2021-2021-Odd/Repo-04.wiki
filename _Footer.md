@@ -124,8 +124,14 @@ Step 1: Prepare a list of design functions
    2. Storage Unit
    3. Indicating Unit
 
+## ESTABLISHING MEANS-MORPHOLOGICAL CHART:
 
-
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---------|------|------|------|------|
+|BASE|<img src="https://4.imimg.com/data4/CV/AB/MY-24740248/fiber-wheel-500x500.jpg" width="100">  Wheels|
+|PASSAGE|<img src="
+|GATE|
+|INDICATOR|
 
 
 
@@ -133,4 +139,4 @@ Step 1: Prepare a list of design functions
 # Refernces
 1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
 2. https://youtu.be/BHQBsswUeT0
-3.
+3.https://en.m.wikipedia.org/wiki/Vending_machine#:~:text=Machines%20of%20this%20new%20category,robotic%20arm%20in%20the%20machine
