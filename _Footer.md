@@ -129,7 +129,7 @@ Step 1: Prepare a list of design functions
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------|
 |BASE|<img src="https://4.imimg.com/data4/CV/AB/MY-24740248/fiber-wheel-500x500.jpg" width="100">  Wheels|
-|PASSAGE|<img src="
+|PASSAGE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.19.20%20AM.jpeg" width="200">
 |GATE|
 |INDICATOR|
 
