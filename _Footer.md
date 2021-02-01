@@ -132,7 +132,7 @@ Step 1: Prepare a list of design functions
 |2|PASSAGE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.19.20%20AM.jpeg" width="200">
 |3|GATE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.26.33%20AM.jpeg" width="200">|
 |4|INDICATOR|<img src="https://www.elementzonline.com/image/cache/catalog/data/products/DISPLAY/LCD%20display/16x2%20LCD%20DISPLAY%20BLUE-500x500.jpeg" width="200">
-|5|STORAGE|
+|5|STORAGE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.37.19%20AM.jpeg" width="200">|
 
 
 
