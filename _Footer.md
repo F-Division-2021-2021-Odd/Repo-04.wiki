@@ -72,7 +72,11 @@ Step 1: Prepare a list of design constraints
 |8|It must be made up of non-toxic material.
 |9|Cost of the machine should be within Rs 4000
 
-## 1.5 Establish Functions
+
+
+# Conceptual Design And Product Architechture
+
+## 2.1 Establish Functions
 Step 1: Prepare a list of design functions
 
           Table 5: Identified Functions
@@ -87,7 +91,7 @@ Step 1: Prepare a list of design functions
 |7|It should have an on/off indicator
 |8|Hold the dispensed nuts and bolts
 
-### Problem Defination Version 1.4
+### Problem Defination Version 2.2
 
   _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should 
   be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should be noted that the machine should be Semi-automatic,portable,hygenic,user 
@@ -95,7 +99,7 @@ Step 1: Prepare a list of design functions
   indicate if the it is switched on or off and hold the dispensed nuts and bolts_   
 
 
-## 1.6 Basic components
+## 2.3 Basic components
 |SL NO.|COMPONENTS| Image|
 |------|----------|------|
 |1|DC-DC LM2596 Buck Converter|<img src="https://5.imimg.com/data5/NU/WM/MY-2/lm2596-dc-dc-buck-converter-step-down-power-module-500x500.jpg" width="100">|
@@ -110,7 +114,7 @@ Step 1: Prepare a list of design functions
 
 
 
-## 1.7 FUNCTION TREE
+## 2.4 FUNCTION TREE
 
 ![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart.png) 
 
@@ -118,7 +122,7 @@ Step 1: Prepare a list of design functions
 ![](https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/Flow%20chart2.png)
 
 
-## 1.9 SUB SYSTEM IDENTIFIED
+## 2.5 SUB SYSTEM IDENTIFIED
 
    1. Dispensing Unit
    2. Storage Unit
@@ -134,7 +138,14 @@ Step 1: Prepare a list of design functions
 |4|INDICATOR|<img src="https://www.elementzonline.com/image/cache/catalog/data/products/DISPLAY/LCD%20display/16x2%20LCD%20DISPLAY%20BLUE-500x500.jpeg" width="200">
 |5|STORAGE|<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-01%20at%207.37.19%20AM.jpeg" width="200">|
 
+## 2.6 Concept Designing
 
+2.6.1 Concept A
+
+
+
+
+ 
 
 # Refernces
 1. https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
