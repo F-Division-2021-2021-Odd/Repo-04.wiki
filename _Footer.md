@@ -72,7 +72,12 @@ Step 1: Prepare a list of design constraints
 |8|It must be made up of non-toxic material.
 |9|Cost of the machine should be within Rs 4000
 
+### Problem Defination Version 1.4
 
+  _Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should 
+  be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should be noted that the machine should be Semi-automatic,portable,hygenic,user 
+  friendly,work for atleast 3 hours a day and should not cost more than Rs 4000.The machine should also come with security and a refill system. It should
+  indicate if the it is switched on or off and hold the dispensed nuts and bolts_
 
  
 
