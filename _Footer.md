@@ -24,7 +24,7 @@
 
 _Design an automated nuts and bolts dispenser. The increasing demands in the field of mechanical products makes it harder to search smaller parts of the machine. Hence designing a nuts and bolts dispenser makes it easier for both industry and the domestic purpose. However it is mostly used for industrial purpose. _
 
-1.2 Basic survey Requirement
+## 1.2 Basic survey Requirement
 |SL.NO|	OBSERVATIONS|	REQUIREMENTS|
 |-----|-------------|---------------|
 |1.|	Weight of machine|	It should be easy to be portable|
@@ -36,35 +36,39 @@ _Design an automated nuts and bolts dispenser. The increasing demands in the fie
 
 Design a automated nuts and bolts dispenser which is user friendly and portable. The machine should not exceed 1.5 ft. x 1.5 ft. x 1.5 ft. The machine should be within 2 kg of weight. It should be able to dispense atleast 5 nuts and bolts per minute. Budget to build should not exceed Rs 4000 and it should be able to work for atleast 3 hours per day
 
-1.3 Identifying clients Requirtment
+## 1.3 Identifying clients Requirtment
 Step 1:Prepare list of the objectives
 
-SL NO.	OBSERVATION
-1	Machine should be Semi-automatic
-2	Machine should be portable.
-3	Machine should be hygienic.
-4	Machine should be User-friendly.
-Problem Defination Version 1.3
+|SL NO.|	OBSERVATION|
+|1.|	Machine should be Semi-automatic.|
+|2.|	Machine should be portable.|
+|3.|	Machine should be hygienic.|
+|4.|	Machine should be User-friendly.|
+
+## Problem Defination Version 1.3
+
 Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should also be noted that the machine should be Semi-automatic,portable,hygenic,user friendly,work for atleast 3 hours a day and should not cost more than Rs 4000
 
-1.4 Identify constraints
+## 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
 
   Table 4: Identified Constraints
-SL NO.	CONSTRAINTS
-1	The range of the machine should be under 2kg
-2	Dimensions 8 cubic ft
-3	Machine should dispense atleast 5 nuts for a min
-4	Machine should dispense atleast 5 types of nuts
-5	Machine should dispense a nut at a time
-6	The machine should work for 3 HRS continuously.
-7	Machine should be durable for 8 to 10 uses.
-8	It must be made up of non-toxic material.
-9	Cost of the machine should be within Rs 4000
-Problem Defination Version 1.4
+|SL NO.|	CONSTRAINTS|
+|1.|	The range of the machine should be under 2kg|
+|2.|	Dimensions 8 cubic ft|
+|3.|	Machine should dispense atleast 5 nuts for a min.|
+|4.|	Machine should dispense atleast 5 types of nuts.|
+|5.|	Machine should dispense a nut at a time.|
+|6.|	The machine should work for 3 HRS continuously.|
+|7.|	Machine should be durable for 8 to 10 uses.|
+|8.|	It must be made up of non-toxic material.|
+|9.|	Cost of the machine should be within Rs 4000|
+
+## Problem Defination Version 1.4
+
 Design an automated nuts and bolts dispenser which dispenses atleast 5 nuts and bolts per minute and should be friendly in nature. The machine should be under 2 kg of weight and around 1.5 ft. x 1.5 ft. x 1.5 ft. It should be noted that the machine should be Semi-automatic,portable,hygenic,user friendly,work for atleast 3 hours a day and should not cost more than Rs 4000.The machine should also come with security and a refill system. It should indicate if the it is switched on or off and hold the dispensed nuts and bolts
 
-Refernces
+### Refernces
 https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
 https://youtu.be/BHQBsswUeT0 3.https://en.m.wikipedia.org/wiki/Vending_machine#:~:text=Machines%20of%20this%20new%20category,robotic%20arm%20in%20the%20machine
 .
