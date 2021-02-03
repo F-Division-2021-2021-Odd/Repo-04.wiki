@@ -40,6 +40,7 @@ Design a automated nuts and bolts dispenser which is user friendly and portable.
 Step 1:Prepare list of the objectives
 
 |SL NO.|	OBSERVATION|
+|------|-------------------|
 |1.|	Machine should be Semi-automatic.|
 |2.|	Machine should be portable.|
 |3.|	Machine should be hygienic.|
@@ -54,6 +55,7 @@ Step 1: Prepare a list of design constraints
 
   Table 4: Identified Constraints
 |SL NO.|	CONSTRAINTS|
+|------|-------------------|
 |1.|	The range of the machine should be under 2kg|
 |2.|	Dimensions 8 cubic ft|
 |3.|	Machine should dispense atleast 5 nuts for a min.|
