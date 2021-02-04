@@ -35,6 +35,8 @@ Step 1: Prepare a list of design functions
    2. Storage Unit
    3. Indicating Unit
 
+***
+
 ## ESTABLISHING MEANS-MORPHOLOGICAL CHART:
 
 |SL NO.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
