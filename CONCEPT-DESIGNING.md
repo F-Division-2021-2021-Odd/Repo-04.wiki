@@ -37,3 +37,20 @@
 
 
 <img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-04%20at%2011.32.26%20PM%20(1).jpeg" width="500">
+
+
+3.1.4 Concept D
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img src="https://raw.githubusercontent.com/F-Division-2021-2021-Odd/Repo-04/main/WhatsApp%20Image%202021-02-04%20at%2011.32.26%20PM%20(2).jpeg" width="500">
