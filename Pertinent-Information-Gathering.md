@@ -38,7 +38,7 @@ Automatic Sanitizer Dispensing Machine
 
 # What Is Automatic Nuts Dispenser?
 
-Automatic Nuts Dispenser is and automated and computerized machine which dispenses nuts as per the user desire.Unlike other automated dispensing machines ,these types of machine are not for daily use.These dispensers are of a common sight in factories and large industries.
+Automatic Nuts Dispenser is an automated and computerized machine which dispenses nuts as per the user desire.Unlike other automated dispensing machines ,these types of machine are not for daily use.These dispensers are of a common sight in factories and large industries.
 
 Since the size of the nuts are very small it gets hard to manage and store them.Chances of losing the nuts are higher .While some are never to be found,some gets into small gaps of costly machines in the factories which breaks the machines.To minimize these types of accidents automated nuts dispenser have been created.It not only dispenses nuts but also stores them inside.
 
