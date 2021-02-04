@@ -15,4 +15,29 @@ Guideline on the interdisciplinary safe use of automated dispensing cabinets. In
 
 
 <img src="https://img1.exportersindia.com/product_images/bc-full/dir_180/5376160/glue-dispensing-machine-automatic-glue-dispenser-1512117870-3490333.jpeg" width="300">
+
+
+
+
+
 Automatic Glue Dispensing Machine
+
+
+
+
+
+
+<img src="https://www.techinstro.com/wp-content/uploads/2020/05/Automatic-Sanitizer-Dispenser1-scaled.jpg" width="300">
+
+
+Automatic Sanitizer Dispensing Machine
+
+
+
+# What Is Automatic Nuts Dispenser?
+
+
+
+
+
+
