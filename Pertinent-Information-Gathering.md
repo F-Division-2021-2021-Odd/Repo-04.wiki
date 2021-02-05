@@ -51,7 +51,7 @@ Since the size of the nuts are very small it gets hard to manage and store them.
 
 
 
-             Fig:Automated nuts and bolts feeder
+             Fig: Automated nuts feeder
 
 
 
