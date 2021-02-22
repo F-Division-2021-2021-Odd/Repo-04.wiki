@@ -9,3 +9,20 @@ Other options are often offered in a manufacturer's line of pads, such as wings 
 
 # References
 https://en.wikipedia.org/wiki/Sanitary_napkin
+
+# What Is A Sanitary Napkin Dispening Machince?
+
+Sanitary Napkin Vending machine is an essential technology product that should become a norm at all commercial and public places. Automatic Sanitary Napkin dispenser allows women to avail sanitary pads at their disposal without any human contact whatsoever. A simple coin-operated Sanitary Pad dispenser machine is designed to help women at organizations during menstrual emergencies.
+
+### The Dispensing Machince Features
+-The machine will instantly notify whenever there is a shortage of supply of sanitary pads.
+
+-Sanitary Napkin Vending machine can be wall-mounted at women’s washroom facility at your premises for easy and private access.
+
+-Coin-based sanitary pad dispensing unit eliminates the risk of infection.
+
+-Women can check the availability/unavailability of the sanitary pads from the LED indicators on the unit.
+
+-Napkin loading on spiral eases the process of dispensing or adding sanitary pads safely and securely.
+# References.
+https://neteindia.com/nete-sanitary-napkin-vending-machine/
