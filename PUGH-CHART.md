@@ -10,20 +10,20 @@
 
  | OBJECTIVE   | WEIGHTAGE | DESIGN IDEA-1 | DESIGN IDEA-2 | DESIGN IDEA-3 | DESIGN IDEA-4 |
  |-------------| --------- | ------------- | ------------- | ------------- | ------------- |
- | Safety      |09| ++ | - |datum  |+  |  
- | Ease of use | 10|++  | -- |datum |+  |
+ | Safety      |09| ++ | - |datum  |+ |  
+ | Ease of use | 10|++ | -- |datum |++|
  | Automatic   |06|+|++|datum|--|
  | Portability |07|--|+|datum|++|
-|    cost     |05|+|--------------|----------------|---------------|
- | -Score      |-----------|---------------|---------------|---------------|---------------|
- | +Score      |-----------|---------------|---------------|---------------|---------------|
- | Total       |-----------|---------------|---------------|---------------|---------------|
+|    cost     |05|+|+|-|--|
+ | -Score      | |14|34 |00|22 |
+ | +Score      | |49|19 |00|43 |
+ | Total       |37|35|-15 |00|21|
 
 JUSTIFICATION
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Safety|----------------------------|-------------|
-|2| Ease of use |--------|-----------|------------|
-|3|Probality|----------|----------|------------|
-|4|Use of standard parts|----------|--------|--------|
-|5|Cost|------------|--------|---------|
+||* Safety|++ |It is safer to use than the considered system as it has a better lock system and sensors | 
+||*  Ease of use |++ |it takes lesser time and effort to use  | 
+|1|* Probality|--|The system is fixed and is not portable | 
+||* Use of standard parts| | | |
+||* Cost| | | |
