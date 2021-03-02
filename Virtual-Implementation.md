@@ -20,7 +20,7 @@ motor used is 30rpm
 
 Adaptor to be used
  
-Motor - 300mA * 1.2 = 468mA
+Motor - 300mA * 1.5 = 450mA
 
 approximately it is equal to 0.5A at 12V 
 
