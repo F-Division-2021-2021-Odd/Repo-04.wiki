@@ -38,3 +38,6 @@ approximately it is equal to 0.5A at 12V
 ![](https://github.com/F-Division-2021-2021-Odd/Repo-04/blob/main/Screenshot%20(5).png?raw=true)
 
 ### Handle:
+
+
+![](https://github.com/F-Division-2021-2021-Odd/Repo-04/blob/main/Handle.png?raw=true)
