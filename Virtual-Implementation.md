@@ -3,7 +3,7 @@
 
 
 # Circuit Diagram
-![Circuit diagram](https://github.com/F-Division-2021-2021-Odd/Repo-04/blob/main/circuit%20diagram.png?raw=true)
+![](https://github.com/F-Division-2021-2021-Odd/Repo-04/blob/main/circuit%20diagram.png?raw=true)
 
 # Motor Sizing
 m=50g + 50g (napkins and springs)
@@ -32,3 +32,6 @@ approximately it is equal to 0.5A at 12V
 
 ## Sprint 1
 
+### Door:
+
+1.
