@@ -25,4 +25,6 @@ Motor - 300mA * 1.5 = 450mA
 
 approximately it is equal to 0.5A at 12V 
 
+#3-D Implementation 
+
 
