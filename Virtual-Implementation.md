@@ -34,4 +34,4 @@ approximately it is equal to 0.5A at 12V
 
 ### Door:
 
-1.
+1.<img src="" width="200">
